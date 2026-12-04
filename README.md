@@ -383,4 +383,17 @@ Blender에서 내보낸 메시를 다시 열고 원본 뼈 33개와 기존 대�
 
 같은 날 새 첨부 그림을 바탕으로 초록색 눈과 파란색 네 꼭짓점 별 세 개로 이루어진 헤일로를 살려 OpenAI ImageGen에서 1086×1448 원본을 다시 그렸습니다. 새 첨부 그림의 제작자와 배포 허용 범위는 미확인입니다. 두 DDS를 교체하면서 기존 알파와 소형 종이 틀을 보존했고 실제 크기의 미리보기를 확인했습니다. 게임 내 표시는 미검증입니다.
 
+### 민주주의의 병기창 삽화
+
+2026-12-05에 사용자가 승인한 OpenAI ImageGen 그림 두 장을 적용했습니다. 본체의 AI 생성 공장 사진을 구도와 작업 장면의 참고로 삼아, 여성 블루 아카이브 모브들이 선반을 조작하고 금속 부품을 검사하는 컬러 삽화를 그렸습니다. 전경과 배경 모브의 눈은 모두 앞머리로 가렸습니다. 도구가 모델명은 공개하지 않았습니다.
+
+| 화면 | 이벤트 · 스프라이트 | 교체 파일 · 규격 |
+| --- | --- | --- |
+| 국내 사건 | `HOK_KOR_democratic_arsenal.1` · `GFX_HOK_KOR_democratic_arsenal_domestic` | [domestic.dds](gfx/event_pictures/HOK_KOR/democratic_arsenal/domestic.dds) · 209×176 |
+| 세계 뉴스 | `HOK_KOR_democratic_arsenal.2` · `GFX_HOK_KOR_democratic_arsenal_news` | [news.dds](gfx/event_pictures/HOK_KOR/democratic_arsenal/news.dds) · 397×153 |
+
+본체 `9346b35` 기반 작업 트리의 `interface/HOK_KOR_democratic_arsenal.gfx`가 참조하는 동일 상대 경로를 사용합니다. 원본 전체를 Lanczos 방식으로 축소해 본체와 같은 비압축 BGRA32 DDS, 1프레임으로 저장했습니다. 국내 사건은 종이 테두리 바깥의 투명도를 보존했고 뉴스는 불투명입니다. 본체와 DDS 헤더 일치, 디코딩한 픽셀과 축소 PNG의 일치 및 실제 표시 크기 미리보기를 확인했습니다. 애니 서브모드 조합의 게임 내 표시는 미검증입니다.
+
+PNG 제작 원본과 생성 기록은 `C:\hoi\test\anime-democratic-arsenal-illustrations-20261205\`, 변환 레시피와 확인 자료는 `C:\hoi\test\anime-democratic-arsenal-apply-20261205\`에 보존했습니다. 파일별 참고 이미지, 생성 프롬프트, 원본·최종 DDS 해시와 매핑은 [제작 기록](docs/democratic-arsenal-assets.json)에 남겼습니다.
+
 개발 작업 위치와 검증 범위는 [AGENTS.md](AGENTS.md)를 참고하세요.

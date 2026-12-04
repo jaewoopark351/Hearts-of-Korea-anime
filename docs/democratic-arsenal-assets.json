@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-05",
+  "scope": "Approved anime factory illustrations exported and integrated at the parent mod texture paths.",
+  "authorship": {
+    "artwork": "AI-generated Blue Archive themed female background-student illustrations; every visible eye concealed by bangs.",
+    "tool": "Built-in image_gen",
+    "model": "Not exposed by tool",
+    "references": "Parent mod AI-generated fictional factory photographs used for composition and work scenes; no archival photographs."
+  },
+  "baseline": {
+    "submod_commit": "8179635bfe069de944444132d08815948883f2fa",
+    "parent_commit": "9346b3588ff1b08e1a57b1d392ce078ad6110933",
+    "parent_asset_state": "Arsenal event, sprite and DDS files are untracked in the parent working tree."
+  },
+  "external_originals": "C:\\hoi\\test\\anime-democratic-arsenal-illustrations-20261205",
+  "external_conversion_evidence": "C:\\hoi\\test\\anime-democratic-arsenal-apply-20261205",
+  "processing": "Whole-canvas Lanczos resize, RGBA image export to legacy uncompressed BGRA32 DDS. No crop, repaint, or compositing.",
+  "converter": {
+    "library": "Pillow",
+    "version": "13.0.0"
+  },
+  "assets": [
+    {
+      "role": "domestic",
+      "event_id": "HOK_KOR_democratic_arsenal.1",
+      "sprite": "GFX_HOK_KOR_democratic_arsenal_domestic",
+      "parent_sprite_definition": "interface/HOK_KOR_democratic_arsenal.gfx",
+      "runtime_path": "gfx/event_pictures/HOK_KOR/democratic_arsenal/domestic.dds",
+      "dimensions": [
+        209,
+        176
+      ],
+      "format": "Uncompressed BGRA32, legacy DDS, 1 frame, no mipmaps",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "source_dimensions": [
+        1368,
+        1150
+      ],
+      "source_png": "C:\\hoi\\test\\anime-democratic-arsenal-illustrations-20261205\\domestic.png",
+      "source_sha256": "83c1b634c7fc9ca00f9b66a93174377db7a4c6d8603c3be36773ac0543284226",
+      "generation_original": "C:\\Users\\jaewo\\.codex\\generated_images\\01a241d7-0877-7c63-9c1d-31151389ef8d\\exec-6da9a92a-4d6d-424c-b0dd-e1ae28059fb2.png",
+      "reference_image": "C:\\hoi\\hearts_of_korea\\docs\\assets\\democratic-arsenal\\generated\\photos\\domestic_selected.png",
+      "reference_sha256": "48085C0AA903854E472365B3413B545EA6FC1F1524848D1DF71F57943E3EB146",
+      "generation_prompt": "Use case: illustration-story / style-transfer.\nAsset: one finished anime illustration for the DOMESTIC country event \"Arsenal of Democracy\" in a Hearts of Iron IV Blue Archive themed submod. This is image 1 of 2, output ONLY this single image.\nInput image: the supplied local image is a COMPOSITION AND SCENE REFERENCE, not a style reference. Re-create its factory work scene as a polished full-color Blue Archive-style 2D anime illustration. Keep the compact landscape canvas about 1.19:1, appropriate for eventual display at 209x176.\nComposition: foreground left, a female background-student machinist in a plain factory cap operating the handwheel of a large 1930s cast-iron lathe; foreground right, another female background student uses a caliper to inspect a machined artillery shell casing at the workbench. Two or three smaller female background-student workers operate machinery behind them. Preserve the reference's window grid, overhead drive belts and pulleys, solid lathe silhouette, metal shavings, and a few upright metal shell casings. Everyone is actively working, natural candid poses, readable hands and coherent machinery.\nCharacters: ONLY generic female Blue Archive mob students, no named heroines, each with a simple luminous halo, varied blue-gray / pale blond / brown hair and practical modest blue-gray work jackets with rolled sleeves, some plain work caps. They read as Blue Archive school mobs in factory workwear.\nMANDATORY on EVERY character, including all tiny background characters: thick opaque long bangs descend to the nose bridge and completely conceal BOTH EYES. No visible eye, iris, pupil, eyelid line, eyelashes or eye highlight, no eyes peeking through individual strands. Use bangs with a soft shadow beneath, never a censor bar, blindfold or goggles. Small noses and subtle neutral or smiling mouths are visible. Background figures may be turned away, but no visible eyes anywhere.\nStyle: clean refined anime linework, soft cel shading, Blue Archive background-art quality; restrained blue-gray, cream and warm steel colors, gentle daylight through tall windows. Fully drawn illustration, not photorealism, not grayscale.\nBorder: retain the reference's thin worn ivory photographic-paper border, very slight counterclockwise tilt and dark second paper corner behind it; the artwork INSIDE the paper is colored anime. Genuine transparent alpha OUTSIDE the paper; no checkerboard printed into image. Fill nearly all canvas, no large empty margin.\nConstraints: all foreground and background people female, unsexualized practical workwear; no men, no facial hair, no readable text, logos, captions or watermark. Keep the entire important work scene within the paper and easy to read at small size. No panels or collage.",
+      "runtime_sha256": "88acd1d0f8026c9c9230162ab9feb21f2158b0eb05e4d4f94440b0b366ebe8f6",
+      "runtime_bytes": 147264,
+      "native_preview": "C:\\hoi\\test\\anime-democratic-arsenal-apply-20261205\\previews\\domestic-native.png"
+    },
+    {
+      "role": "news",
+      "event_id": "HOK_KOR_democratic_arsenal.2",
+      "sprite": "GFX_HOK_KOR_democratic_arsenal_news",
+      "parent_sprite_definition": "interface/HOK_KOR_democratic_arsenal.gfx",
+      "runtime_path": "gfx/event_pictures/HOK_KOR/democratic_arsenal/news.dds",
+      "dimensions": [
+        397,
+        153
+      ],
+      "format": "Uncompressed BGRA32, legacy DDS, 1 frame, no mipmaps",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "source_dimensions": [
+        2021,
+        778
+      ],
+      "source_png": "C:\\hoi\\test\\anime-democratic-arsenal-illustrations-20261205\\news.png",
+      "source_sha256": "cb31bfdbfc8c45eecaf8f5231d7f836ea84247f7559f7b0f2baa7c43c0d00c61",
+      "generation_original": "C:\\Users\\jaewo\\.codex\\generated_images\\01a241d7-0877-7c63-9c1d-31151389ef8d\\exec-8fa5b668-5904-4e6f-9662-7ae8078af552.png",
+      "reference_image": "C:\\hoi\\hearts_of_korea\\docs\\assets\\democratic-arsenal\\generated\\photos\\news_selected.png",
+      "reference_sha256": "7F0AEB69BAEA04D49A1641B24686A9ACC937C9DF8FBB42147CBB4B7C05230DBC",
+      "generation_prompt": "Use case: illustration-story / style-transfer.\nAsset: one finished anime illustration for the WORLD NEWS event \"Arsenal of Democracy\" in a Hearts of Iron IV Blue Archive themed submod. This is image 2 of 2, output ONLY this single image.\nInput image: the supplied local image is a COMPOSITION AND SCENE REFERENCE, not a style reference. Re-create the pictured busy factory floor as a polished full-color Blue Archive-style 2D anime illustration. Very wide landscape canvas, exact approximate ratio 2.60:1, eventual small display 397x153. Full bleed rectangular artwork, opaque background, no paper edge.\nComposition closely follows the reference: THREE female background-student workers along a broad bench in the lower central foreground, leaning forward and examining machined steel components. Left girl in plain work cap holds a cylindrical part in both hands; middle girl uses a caliper on a part; right girl in a plain work cap examines work at the bench. Rows of short machined steel parts and wooden crates fill the front edge, with stacks of metal rings on the right. Female mob workers at lathes on far left, a drill press on far right, and several female mob workers among orderly rows of period machine tools in the middle distance. Tall industrial grid windows on the right, overhead belt drives, steel columns and depth into the factory on the left. All actively working, coherent believable machinery and hand poses. Keep heads, halos and action comfortably inside the panorama.\nCharacters: ONLY generic female Blue Archive mob students, no named heroines; simple luminous halos; varied blue-gray / pale blond / brown hair, modest practical blue-gray work jackets with rolled sleeves and a few plain work caps. They read as Blue Archive school mobs in factory workwear.\nMANDATORY for EVERY person, including all tiny background figures: dense opaque long bangs cover BOTH EYES completely down to the nose bridge. Absolutely no eye, iris, pupil, eyelid line, eyelashes or eye highlight; no eyes peeking between hair strands. Shadow under the bangs, no censor bar, blindfold or goggles. Small noses and calm mouths can show; distant figures may turn away. There must be no visible eyes anywhere.\nStyle: clean anime linework and soft cel shading, Blue Archive background-art quality; restrained blue-gray, cream, warm steel and wood palette, warm daylight, carefully organized industrial atmosphere. Match the domestic companion scene in design. A colored anime drawing, not a photograph and not grayscale.\nConstraints: all visible foreground and background people female, unsexualized practical workwear; no men, facial hair, modern CNC screens, logos, readable text, captions or watermark. A single coherent panoramic image, no panels, no collage, no borders.",
+      "runtime_sha256": "f8129a50f6c61b0a2cb5be53074b43f8c633f07da5f1ec8febfb3020837bb5db",
+      "runtime_bytes": 243092,
+      "native_preview": "C:\\hoi\\test\\anime-democratic-arsenal-apply-20261205\\previews\\news-native.png"
+    }
+  ],
+  "validation": {
+    "static": "Header bytes match corresponding parent DDS; decoded pixels match resized source exactly; source hashes match approved generation record.",
+    "native_size_preview": "Visually inspected both decoded DDS images at final 209x176 and 397x153 sizes; framing, concealed eyes, paper transparency and opaque panorama preserved.",
+    "runtime_ui": "Not run for this anime submod integration; parent photo UI observations do not verify these anime textures."
+  }
+}
