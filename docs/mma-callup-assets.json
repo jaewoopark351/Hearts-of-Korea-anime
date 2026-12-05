@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-05",
+  "scope": "Approved induction-notice illustration for the five Korean MMA call-up country events; one same-path texture override only.",
+  "authorship": {
+    "artwork": "AI-generated Blue Archive Gehenna female mob illustration, edited to add induction notices; every depicted eye concealed by bangs and cap shadows.",
+    "tool": "Built-in image_gen",
+    "model": "Not exposed by tool",
+    "character_design_reference": "Blue Archive / Gehenna Academy; no downloaded character illustration used as a direct generation input.",
+    "reference_roles": "Initial generation had no image input; the earlier parent infantry-march image supplied scene context in conversation. The notice edit used only the first generated illustration as its image input. Parent DDS used only as the technical format and alpha-mask reference during conversion.",
+    "distribution_basis": "User-approved AI-generated derivative fan illustration for this Blue Archive-themed submod; no third-party fanart image was copied. Underlying Blue Archive character-design rights remain with their respective owners; no separate official distribution licence is asserted."
+  },
+  "baseline": {
+    "submod_commit": "5dc497bd7da886da49e5f83c7147a8555f0f9146",
+    "parent_commit": "c67b3f58ce03fd8a2b40b6a279efdb9fa568f71c",
+    "parent_asset_state": "MMA event, GFX and DDS are untracked files in the parent working tree at integration time.",
+    "existing_submod_texture": "Absent before integration.",
+    "descriptor_sha256": "38e3894029c7f701ddccbaa0f1f9f1e10bcdb418d683dcc3a01309330f277d4e",
+    "parent_files_sha256": {
+      "gfx/event_pictures/HOK_KOR/mma_callup/report_event_korean_war_march.dds": "61d915e8aa0f55b1bf7196aae368a4f7d9aad4c017608e3b4c10df20247e7ee5",
+      "interface/HOK_KOR_mma_callup_event_pictures.gfx": "4028ed5ded83019a7e6ac0b06838e79ffe5f1b8dfc1684fe1337905b733a2014",
+      "events/HOK_KOR_mma_callup.txt": "1fccc8b0d143b595d7ea90804c49789791adeefdd784d07d75aad3bbf89027c3"
+    }
+  },
+  "external_originals": "C:\\hoi\\test\\anime-mma-gehenna-illustration-20261205",
+  "external_conversion_evidence": "C:\\hoi\\test\\anime-mma-gehenna-apply-20261205",
+  "generation": [
+    {
+      "stage": "initial",
+      "image_input": null,
+      "source_png": "C:\\hoi\\test\\anime-mma-gehenna-illustration-20261205\\gehenna-mob-callup-eyes-hidden.png",
+      "source_sha256": "51213ad9cfd44cbf45a25b15da1d7f2f110d1f28178397bf613a9e1619fdf804",
+      "generation_original": "C:\\Users\\jaewo\\.codex\\generated_images\\01a24664-37c5-7a02-b849-18d4d6f78d2d\\exec-a9ced0a9-9fd2-4976-9a99-66f55a7974b3.png",
+      "prompt": "Use case: illustration-story. Create ONE finished color anime illustration for a Hearts of Iron IV military conscription/call-up event, featuring ONLY ordinary female Gehenna Academy mob students from Blue Archive. This is a newly drawn scene, with the theme of the earlier infantry-march event picture: a column of conscripted recruits marching along a dusty country road toward the viewer, rifles carried safely on slings and canvas packs on their backs, a few figures prominent in the foreground and smaller female recruits receding behind them. Make the Gehenna mob identity unmistakable: pale silver/white bobbed hair, heavy long bangs, black peaked school-uniform caps, black and deep charcoal Gehenna uniforms with restrained red trim and red neckties, pleated skirts, dark stockings and sturdy boots, small demon horns and characteristic floating Gehenna-style halos. Natural practical uniforms, fully clothed, serious everyday mobilization mood. CRITICAL: NO EYES VISIBLE ON ANY PERSON. Every single foreground, midground and background face has both eyes completely physically hidden behind opaque thick bangs and the low cap brim; an additional soft shadow falls across the upper face. No pupils, irises, eye whites, eyelashes, glowing eyes or even closed-eye lines peeking through the hair. Keep noses and small neutral mouths visible. All background people must also be female Gehenna mobs with fully concealed eyes. No named characters, no male soldiers. Hand-painted polished Blue Archive game-event artwork with clean anime linework and softly shaded environments, subdued warm daylight, clear silhouettes that remain legible when reduced to a small game event image. Landscape approximately 6:5 composition, slight elevated viewpoint, marching figures fill the scene with hills and roadside vegetation behind them. Full-bleed illustration only, no paper frame, no screenshot, no UI, no text, no captions, no watermark. Output only the single illustration."
+    },
+    {
+      "stage": "approved-notice-edit",
+      "image_input": "C:\\hoi\\test\\anime-mma-gehenna-illustration-20261205\\gehenna-mob-callup-eyes-hidden.png",
+      "image_input_sha256": "51213ad9cfd44cbf45a25b15da1d7f2f110d1f28178397bf613a9e1619fdf804",
+      "source_png": "C:\\hoi\\test\\anime-mma-gehenna-illustration-20261205\\gehenna-mob-callup-enlistment-notice.png",
+      "source_sha256": "0782bc465f90c8ec66898aeeabfa8416f840b8bb395ad3d1b3cc98adedd85246",
+      "generation_original": "C:\\Users\\jaewo\\.codex\\generated_images\\01a24664-37c5-7a02-b849-18d4d6f78d2d\\exec-b11ea648-8ce2-4a65-8234-a465fb01ef09.png",
+      "prompt": "Use case: precise-object-edit. Edit the provided Gehenna mob marching illustration. Preserve the existing composition, female Blue Archive Gehenna mob identities, silver hair, uniforms, caps, red halos, backpacks, slung rifles, countryside, framing, and polished anime painting style. The essential change is that the foreground recruits are holding their military induction notices prominently in their hands so that the viewer immediately recognizes the experience of receiving an enlistment order. The central foreground girl now holds a slightly creased off-white portrait-oriented A4 paper at chest/upper-waist height with BOTH hands naturally gripping its lower side edges, its printed front facing the viewer clearly. The paper is large and unobstructed, with the exact Korean headline '입영통지서' in large bold black Hangul across the top. Below the headline use restrained official form rows and boxes in fine gray lines, small print implied without invented readable personal information, and a small red rectangular administrative stamp near the bottom. The exact small footer word is '병무청'. Adjust only her hands and forearms as needed for a natural grip, keep the rifle safely on its sling and the backpack on her shoulders. The prominent girls to her left and right also each visibly clutch a similar induction notice in one hand while their other hand holds a pack strap, with '입영통지서' visible on the papers; vary paper height and angle naturally and keep the main girl's notice the clearest. Capture the bleak, relatable dread of the day of military enlistment: tense hands slightly crumpling paper edges, subtly slumped shoulders, small resigned or worried mouths, quiet solemn marching line. Understated deadpan dark humor through this recognizable situation, no exaggerated crying. ALL characters remain female Gehenna mobs. CRITICAL invariant: both eyes of EVERY character, including distant background mobs, stay completely hidden by the same thick opaque bangs and cap-brim shadow. Absolutely no visible pupils, eye whites, closed-eye outlines, or eyelashes. Maintain their hair and hats covering the eyes exactly as in the reference. Keep the rest of the image as close to the original as practical. No added captions, no UI, no watermark, no change of scene. Return only one finished illustration."
+    }
+  ],
+  "processing": "Whole-canvas Lanczos resize to 210x176; replace alpha with the unchanged parent DDS alpha mask; preserve the original 128-byte DDS header and write uncompressed BGRA pixels. No crop, additional repainting, parent RGB copying, or creative changes to the approved image.",
+  "converter": {
+    "library": "Pillow",
+    "version": "13.0.0",
+    "library_location": "C:\\hoi\\test\\korean-democratic-arsenal-asian-photos-20261205\\vendor"
+  },
+  "asset": {
+    "event_ids": [
+      "HOK_KOR_MMA.1",
+      "HOK_KOR_MMA.2",
+      "HOK_KOR_MMA.3",
+      "HOK_KOR_MMA.4",
+      "HOK_KOR_MMA.5"
+    ],
+    "sprite": "GFX_HOK_KOR_mma_callup_event_march",
+    "parent_sprite_definition": "interface/HOK_KOR_mma_callup_event_pictures.gfx",
+    "runtime_path": "gfx/event_pictures/HOK_KOR/mma_callup/report_event_korean_war_march.dds",
+    "dimensions": [
+      210,
+      176
+    ],
+    "format": "Uncompressed BGRA32, legacy DDS, 1 frame, no mipmaps",
+    "source_dimensions": [
+      1374,
+      1145
+    ],
+    "source_png": "C:\\hoi\\test\\anime-mma-gehenna-illustration-20261205\\gehenna-mob-callup-enlistment-notice.png",
+    "source_sha256": "0782bc465f90c8ec66898aeeabfa8416f840b8bb395ad3d1b3cc98adedd85246",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "runtime_sha256": "777e2df12cacb1a621f0f18a9a5144a23aeb1f8b8e0d64b8eb0233b860cc96cc",
+    "runtime_bytes": 147968,
+    "native_preview": "C:\\hoi\\test\\anime-mma-gehenna-apply-20261205\\previews\\mma-callup-native.png"
+  },
+  "validation": {
+    "static": "128-byte DDS header matches current parent exactly; decoded pixels match the resized/masked approved image exactly; every alpha byte matches the parent; approved PNG matches the original image_gen output.",
+    "native_size_preview": "Primary and independent visual inspection at 210x176: central induction notice and its title remain visible; depicted eyes remain concealed; no important subject clipping observed. Fine form-body text is not intended to be readable at native size.",
+    "runtime_ui": "Not run for this anime-submod integration; static mapping and PNG previews do not verify the active launcher copy or game rendering.",
+    "scope_preservation": "No event logic, sprite definitions, descriptor, other textures, or parent-mod files changed by conversion.",
+    "sharing": "The parent event file has exactly five picture references using this sprite: HOK_KOR_MMA.1 through .5. The sprite references only this relative DDS path."
+  },
+  "integration": {
+    "status": "Applied as a same-path texture override in the anime submod.",
+    "readme_before_sha256": "70822083289b9399d8b8a591bd96d570e66f2d530cce7df1c7f419de3792832f",
+    "parent_rgb_reused": false,
+    "parent_alpha_reused": true,
+    "event_logic_changed": false,
+    "descriptor_changed": false,
+    "runtime_test_processes_started": false,
+    "user_settings_changed": false,
+    "git_commit_push_or_workshop_upload": "Not performed."
+  }
+}

@@ -396,4 +396,18 @@ Blender에서 내보낸 메시를 다시 열고 원본 뼈 33개와 기존 대�
 
 PNG 제작 원본과 생성 기록은 `C:\hoi\test\anime-democratic-arsenal-illustrations-20261205\`, 변환 레시피와 확인 자료는 `C:\hoi\test\anime-democratic-arsenal-apply-20261205\`에 보존했습니다. 파일별 참고 이미지, 생성 프롬프트, 원본·최종 DDS 해시와 매핑은 [제작 기록](docs/democratic-arsenal-assets.json)에 남겼습니다.
 
+### 병무청 소집 사건 삽화
+
+2026-12-05에 사용자가 승인한 입영통지서 그림을 적용했습니다. OpenAI ImageGen으로 《블루 아카이브》 게헨나 여성 모브들의 행군 장면을 생성한 뒤, 같은 도구로 앞줄 모브들이 `입영통지서`를 들도록 편집했습니다. 전경과 배경 인물의 눈은 앞머리와 모자 그림자로 가렸습니다. 도구가 모델명은 공개하지 않았습니다. 외부 캐릭터 그림을 생성 입력으로 내려받아 사용하지 않았으며, 블루 아카이브의 캐릭터 디자인 권리는 각 권리자에게 있습니다.
+
+| 화면 | 이벤트 · 스프라이트 | 교체 파일 · 규격 |
+| --- | --- | --- |
+| 병무청 추가 소집 사건 1~5차 | `HOK_KOR_MMA.1`~`.5` · `GFX_HOK_KOR_mma_callup_event_march` | [report_event_korean_war_march.dds](gfx/event_pictures/HOK_KOR/mma_callup/report_event_korean_war_march.dds) · 210×176 |
+
+본체 `c67b3f5` 위의 미커밋 `events/HOK_KOR_mma_callup.txt`와 `interface/HOK_KOR_mma_callup_event_pictures.gfx`가 사용하는 동일 상대 경로입니다. 승인된 그림 전체를 Lanczos 방식으로 축소하고 본체 DDS의 알파를 그대로 적용했습니다. 원본의 128바이트 헤더를 보존한 비압축 BGRA32 DDS, 1프레임이며 mipmap은 없습니다. 본체 사진의 RGB는 사용하지 않았습니다. 이벤트·스프라이트 정의와 descriptor는 변경하지 않았습니다.
+
+DDS 헤더·알파의 본체 일치, 디코딩 픽셀의 변환본 일치, 5개 사건의 연결 및 실제 크기 미리보기를 확인했습니다. 210×176에서도 중앙의 통지서 제목과 모브의 눈 가림을 확인했으며 작은 본문 글자는 판독 대상으로 삼지 않았습니다. 애니 서브모드 조합의 게임 내 표시는 미검증입니다.
+
+생성 원본 두 장은 `C:\hoi\test\anime-mma-gehenna-illustration-20261205\`, 변환 레시피·미리보기·검증 자료와 변경 전 README는 `C:\hoi\test\anime-mma-gehenna-apply-20261205\`에 보존했습니다. 생성·편집 프롬프트, 입력·최종 파일 해시와 매핑은 [제작 기록](docs/mma-callup-assets.json)에 남겼습니다.
+
 개발 작업 위치와 검증 범위는 [AGENTS.md](AGENTS.md)를 참고하세요.
