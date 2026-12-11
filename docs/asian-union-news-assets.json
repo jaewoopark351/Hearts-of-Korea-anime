@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-11",
+  "scope": "User-approved Asian Union founding illustration; one same-path texture override shared by two existing news events.",
+  "authorship": {
+    "artwork": "AI-generated Blue Archive fan illustration: Mika (left), Nagisa (center), Seia (right) at an Asian Union founding treaty signing ceremony. No background people.",
+    "tool": "Built-in image_gen",
+    "model": "Not exposed by tool",
+    "generation_date": "2026-12-11",
+    "character_designs": "Blue Archive; underlying character-design rights remain with their respective owners.",
+    "reference_role": "Decoded prior submod tea-party DDS used as a visual style and Nagisa/Mika identity reference; composition was redrawn.",
+    "prior_asset_credit": "Individual original creator, source and redistribution permission for the prior submod tea-party illustration are unconfirmed. This limitation is preserved.",
+    "distribution_basis": "User authorized generation and integration of this derivative fan illustration into this submod. No separate official character-design or prior-reference distribution licence is asserted."
+  },
+  "baseline": {
+    "submod_commit": "9b618908c34f89b38c604b38ba2acc4d46585308",
+    "parent_commit": "9064e1b565b4062f957799db781ba04900d2b3e2",
+    "submod_initial_worktree": "Clean",
+    "descriptor_sha256": "38e3894029c7f701ddccbaa0f1f9f1e10bcdb418d683dcc3a01309330f277d4e",
+    "readme_before_sha256": "c960d0e90f01e8dd3dde489fcf9f52eb142c39f6040b02d4590adee49e255b59",
+    "previous_submod_texture_sha256": "81d5b0e9d428bb6e22d03d647ae4d7bf20dd807740cf097e08ab84db84c43fbc",
+    "previous_submod_format": "397x153 DXT1/BC1; fully opaque; one 2D texture, one mip level, no lower mipmaps; 31328 bytes.",
+    "parent_files_sha256": {
+      "events/NewsEvents_KOR__013_newsk_13.txt": "14a644468eab4763ee0cc0e366d0a4d5565c92a4ea90d35d25ca33eae43b3d1b",
+      "events/NewsEvents_KOR__006_newsk_6.txt": "56827105aa46af2e410b640a6d135ccbda3f5c714ed64c9bb775a74a95e7a065",
+      "interface/eventpictures_HoK__02_korean_news.gfx": "2122888e3387371d8965dcdfd6ee7d1c5d5b56bc1da0c20b249f14a40f628c5f",
+      "gfx/event_pictures/newsk_event_003.dds": "b995509eccb19a40cad0c4e32867613c28396b392920747ab1bfd679c1f027ca"
+    }
+  },
+  "generation": {
+    "source_png": "C:\\hoi\\test\\20261211-asian-union-art\\asian-union-trinity.png",
+    "source_dimensions": [
+      2025,
+      776
+    ],
+    "source_sha256": "fb7f20f640798357741d5a7be5896948cb4c3013f759b9fa2eeb34089a2c80cf",
+    "generation_original": "C:\\Users\\jaewo\\.codex\\generated_images\\01a26442-a491-70a3-927b-ed3154b99271\\exec-ebb2c500-1e42-4009-bb1c-58c6a1df0fa8.png",
+    "reference_image": "C:\\hoi\\test\\20261211-asian-union-identify\\newsk_event_003.png",
+    "reference_sha256": "9bec2445688933376a93bca7b315e315a4ab00da0a2f7db9ffe4b961eeb060ef",
+    "reference_origin": "gfx/event_pictures/newsk_event_003.dds",
+    "prompt": "Use case: illustration-story. Create ONE finished, high quality anime illustration for the Hearts of Korea / Blue Archive themed HOI4 news event 'Foundation of the Asian Union'. Reimagine the provided tea-party illustration as a solemn but hopeful diplomatic founding ceremony, with THREE immediately recognizable Blue Archive characters: Kirifuji Nagisa (桐藤ナギサ), Misono Mika (聖園ミカ), and Yurizono Seia (百合園セイア). The supplied image is only a visual reference for Nagisa and Mika's recognizable character designs and delicate anime rendering, NOT a composition to preserve. All three must have equal visual clarity and prominent faces.\n\nScene: a 1930s-era diplomatic signing ceremony in an elegant Korean palace reception room in Seoul. A polished dark wooden conference desk in the foreground holds a large open founding charter, a fountain pen, and a few neat document folders. Behind the three leaders, Korean palace windows and traditional carved wood, with a tasteful large relief map of Asia and several subdued ceremonial flag standards. Convey founding an international alliance of Asian countries for cooperation, freedom and peace. The mood is statesmanlike, celebratory, and optimistic, with warm afternoon light, not a tea party or a combat scene.\n\nComposition: very wide landscape, approximately 2.6:1 aspect ratio, preferably 2048 by 784 pixels. Waist-up three-person group portrait behind the signing desk, viewer at desk height. Nagisa in the center as the lead signatory, gracefully holding a fountain pen above the open charter and looking toward the viewer with a composed, assured smile. Mika to one side, warmly and confidently smiling in support. Seia on the other side, calmly holding the treaty's presentation folder, with her face, fox ears, and halo clearly visible. Keep faces, halos, and each character's distinguishing ornaments safely inside the frame. Large readable silhouettes and clean focal hierarchy suitable for eventual downscaling to a 397x153 news picture. Natural anatomy, distinct hands, no interlocking fingers.\n\nCharacter fidelity: Nagisa has her recognizable long light ash-brown hair, delicate feather/wing hair ornaments with green accents, amber eyes, elegant white Trinity outfit with gold trim and her distinctive halo. Mika has long pale pink hair, golden eyes, her recognizable celestial ring halo, white-and-gold Trinity uniform with blue ribbon accents and small angel wings. Seia has long pale blonde hair, prominent fluffy fox ears, red/pink eyes, her recognizable white-and-red Trinity ceremonial outfit and distinctive golden halo. Retain their official identities rather than inventing three generic anime girls. Beautiful polished Japanese anime game event CG, crisp fine linework, expressive faces, luminous but restrained shading, detailed fabric and wood, harmonious white/gold/pastel palette. Respectful, fully clothed diplomatic presentation.\n\nOnly the illustration: no caption, no news UI, no decorative frame, no logos, no readable lettering, no speech bubbles, no watermark. Exactly three foreground characters; no background people."
+  },
+  "processing": "Whole-canvas Lanczos resize from 2025x776 to 397x153; no crop or repainting. Preserve the parent DDS 128-byte header and write only the resized approved illustration as uncompressed BGRA32 pixels; fully opaque alpha.",
+  "converter": {
+    "library": "Pillow",
+    "version": "13.0.0",
+    "library_location": "C:\\hoi\\test\\korean-democratic-arsenal-asian-photos-20261205\\vendor"
+  },
+  "asset": {
+    "event_ids": [
+      "newsk.13",
+      "newsk.6"
+    ],
+    "news_titles": [
+      "아시아 연합을 선언한 대한민국",
+      "김구 대통령"
+    ],
+    "focus_context": "KOR_founding_of_the_asian_union",
+    "sprite": "GFX_newsk_event_003",
+    "parent_event_files": [
+      "events/NewsEvents_KOR__013_newsk_13.txt",
+      "events/NewsEvents_KOR__006_newsk_6.txt"
+    ],
+    "parent_sprite_definition": "interface/eventpictures_HoK__02_korean_news.gfx",
+    "runtime_path": "gfx/event_pictures/newsk_event_003.dds",
+    "dimensions": [
+      397,
+      153
+    ],
+    "format": "Uncompressed BGRA32, legacy DDS, one 2D frame, one mip level, no lower mipmaps",
+    "alpha_extrema": [
+      255,
+      255
+    ],
+    "runtime_sha256": "1ecbf5bcf22e17633f409484a6df8eb91dd19e491b33675a53019c19d2918d6d",
+    "runtime_bytes": 243092,
+    "native_preview": "C:\\hoi\\test\\20261211-asian-union-apply\\newsk_event_003-native.png"
+  },
+  "validation": {
+    "static": "DDS header matches the current parent byte-for-byte; decoded RGBA pixels match the Lanczos-resized approved PNG exactly; source hash matches the original generated PNG.",
+    "native_size_preview": "Visually inspected decoded DDS at 397x153: all three faces, charter signing and presentation folder remain visible. No additional crop; halo tips at the original image edge remain as approved.",
+    "runtime_ui": "Not run; static mapping and decoded previews do not verify the active launcher copy or game rendering.",
+    "sharing": "newsk.13 and newsk.6 both use GFX_newsk_event_003; both intentionally retain their existing shared same-path texture mapping."
+  },
+  "external_evidence": "C:\\hoi\\test\\20261211-asian-union-apply",
+  "cleanup": {
+    "new_test_artifacts_in_repository": false,
+    "runtime_test_processes_started": false,
+    "user_settings_changed": false,
+    "disposable_instrumentation": "None",
+    "preserved": "Approved original, previous DDS/README/descriptor backups, parent mapping evidence, conversion recipe, decoded native-size preview and verification record are outside the repository."
+  },
+  "integration": {
+    "status": "Applied as a same-path texture override in the anime submod.",
+    "runtime_path": "gfx/event_pictures/newsk_event_003.dds",
+    "readme_after_sha256": "717ee52a0b1a21db059a6ad3e3a247bb0526a178f83c1286686dae865fb77f17",
+    "readme_bom_preserved": true,
+    "readme_line_ending": "LF",
+    "event_logic_changed": false,
+    "sprite_definitions_changed": false,
+    "descriptor_changed": false,
+    "parent_files_changed": false,
+    "runtime_test_processes_started": false,
+    "user_settings_changed": false,
+    "git_commit_push_or_workshop_upload": "Not performed."
+  }
+}

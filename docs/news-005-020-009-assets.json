@@ -1,0 +1,402 @@
+{
+  "date": "2026-12-11",
+  "scope": "User-approved integration of the latest 005/020 character corrections and the completed 009 palace/crying-student illustration; three same-path DDS replacements only.",
+  "authorship": {
+    "tool": "Built-in image_gen",
+    "model": "Not exposed by tool",
+    "generation_date": "2026-12-11",
+    "method": "AI generation followed by image_gen character/outfit and flag-detail corrections; exact generation and edit prompts are retained below.",
+    "rights": "Blue Archive character and official-reference illustration rights remain with their respective owners. User authorized creation and integration of derivative fan illustrations; no separate official redistribution licence is asserted.",
+    "prior_assets": "Individual original creators, sources and redistribution permissions of the previous submod pictures and photographic scene references remain unconfirmed; their previous status is preserved."
+  },
+  "baseline": {
+    "submod_commit": "9b618908c34f89b38c604b38ba2acc4d46585308",
+    "parent_commit": "9064e1b565b4062f957799db781ba04900d2b3e2",
+    "initial_worktree_status": "M README.md\n M gfx/event_pictures/newsk_event_003.dds\n?? docs/asian-union-news-assets.json",
+    "preserved_workspace_files_sha256": {
+      "README.md": "717ee52a0b1a21db059a6ad3e3a247bb0526a178f83c1286686dae865fb77f17",
+      "descriptor.mod": "38e3894029c7f701ddccbaa0f1f9f1e10bcdb418d683dcc3a01309330f277d4e",
+      "gfx/event_pictures/newsk_event_003.dds": "1ecbf5bcf22e17633f409484a6df8eb91dd19e491b33675a53019c19d2918d6d",
+      "docs/asian-union-news-assets.json": "57751e09c47c226160edd27d18aba77e51212b9ca19606b1b81871c1954b2ae4"
+    },
+    "parent_files_sha256": {
+      "interface/eventpictures_HoK__02_korean_news.gfx": "2122888e3387371d8965dcdfd6ee7d1c5d5b56bc1da0c20b249f14a40f628c5f",
+      "gfx/event_pictures/newsk_event_005.dds": "1bd1d64023958c8bb655774cd26b5ee516770811d72ae2b9fd4689bbda3dab3f",
+      "events/NewsEvents_KOR__008_newsk_8.txt": "fbe54fe382c0a2f0591b9fba871f7e62f32d95887f4cec824a262da6c84be841",
+      "gfx/event_pictures/newsk_event_020.dds": "4a87d500a4155c1e6e35e202fcc665ff56e9548cc0176bd4dc8cfd2f3c7eabad",
+      "events/NewsEvents_KOR__028_newsk_28.txt": "aa3ab1cfe8d309dbb6beda7a2819f427e669c34b80457182adf9c290b16c2bcd",
+      "gfx/event_pictures/newsk_event_009.dds": "582fa52d7edba820640741796918a7d5cc0d1a4bf45be69d9c6165018a5886b0",
+      "events/NewsEvents_KOR__011_newsk_11.txt": "e066de8d3e2f6a1554122f6076ad431c31305a0fd3849e526e98d3f92f0982d2"
+    }
+  },
+  "generation_history": {
+    "initial_three_illustrations": {
+      "date": "2026-12-11",
+      "tool": "Built-in image_gen",
+      "model": "Not exposed by tool",
+      "scope": "Artwork-only previews; three requested DDS files were not changed",
+      "initial_jobs": [
+        {
+          "key": "newsk_event_005",
+          "args": {
+            "transparent_background": false,
+            "prompt": "Use case: illustration-story. Asset: ONE finished panoramic Blue Archive anime event illustration for newsk_event_005, a formal government founding proclamation. This is a NEW illustration, not a recreation of a city silhouette image. Exactly FIVE main female characters, all immediately identifiable as their official Blue Archive identities. KURODATE HARUNA (黒舘ハルナ), NOT Igusa Haruka, stands in the CENTER, largest and in front, poised and confident behind a modest dark ceremonial announcement lectern with no lettering. She has long silver hair, red eyes, her recognizable black military-style cap and black/red elegant uniform, official halo and ornaments. Around Haruna are ALL FOUR members of Gehenna's Prefect Team, standing side by side in two flanking pairs: Sorasaki Hina (空崎ヒナ), Amau Ako (天雨アコ), Shiromi Iori (銀鏡イオリ), Hinomiya Chinatsu (火宮チナツ). Hina has long pale lavender hair, prominent dark horns and her small stature; Ako has blue hair and her recognizable horns and official Prefect uniform; Iori has dark tan skin, SILVER twin tails, red eyes and her official black Prefect uniform; Chinatsu has pale pink hair, round glasses and her official Prefect outfit. Preserve the official character-specific hair, faces, horns, halos, outfits and height relationships. Five distinct faces, no one hidden behind anyone else, no missing or duplicated team member. Haruna is visually the lead and looks toward the viewer, while the four Prefects solemnly stand beside her in support during an official proclamation.\n\nBackground unmistakably Gehenna Academy: impressive red-and-black Gothic academy architecture, tall arched windows and spires, carved stone entrance, restrained dark red ceremonial drapery and Gehenna-style architectural emblems. A serious official academy forecourt ceremony, daytime warm light, dignified and orderly, expressive characters without battle action. Keep the entire cast close and prominent, waist-up or upper-thigh framing, all faces and distinctive halos comfortably within the image. Exactly five main characters, no crowd needed.\n\nStyle: polished Japanese anime game event CG consistent with Blue Archive, beautiful fine linework, careful expressive faces, soft clean cel shading and luminous highlights, detailed but readable architecture. Full-color. Very wide horizontal panorama about 2.6:1, preferably 2048x784, suitable for eventual news display at 397x153; use the entire width for the five-character lineup and maintain clear silhouettes at small size. Fully clothed, nonsexualized official presentation. Illustration only, opaque background, no captions, no typography, no news UI, no panels, no collage, no watermark."
+          }
+        },
+        {
+          "key": "newsk_event_020",
+          "args": {
+            "referenced_image_paths": [
+              "C:\\hoi\\test\\20261211-news-005-020-009-review\\newsk_event_020.png"
+            ],
+            "transparent_background": false,
+            "prompt": "Use case: illustration-story / style-transfer. Create ONE finished full-color Blue Archive anime news illustration for newsk_event_020, 'Liberation of Seoul'. Input image role: the supplied archival marching photograph is only a broad composition and flag-parade reference. Redraw the entire scene as a beautiful Blue Archive game event CG, with Gehenna AND Trinity female students marching together and proudly holding flags in a liberation celebration. Not a grayscale photo. The crowd is exclusively female Blue Archive students, with many distinctive floating halos. Gehenna students wear dark black/charcoal school uniforms with restrained red accents, some black caps and small demon horns; Trinity students wear elegant white/cream and navy school uniforms with blue ribbons and angelic motifs. Clearly show both schools among the main foreground flag bearers and in the background. Several foreground students with readable joyful and relieved faces, classmates side by side, natural hands gripping real flagpoles, larger rows of female students carrying school banners behind them. A peaceful triumph and welcoming homecoming atmosphere in a broad Seoul street; intact Korean palace roofs and city buildings in the distance, cheerful daylight. No devastation.\n\nMANDATORY KEY SUBJECT: at least ONE large, clear and fully recognizable SOUTH KOREAN TAEGEUKGI among the carried flags, prominent near the center, not concealed or cut off. Draw its actual design carefully: white rectangular field, a central red-over-blue taegeuk circle, and FOUR distinct black trigrams, one in each corner: geon three solid bars upper left; gam solid-broken-solid upper right; ri broken-solid-broken lower left; gon three broken bars lower right. The central flag faces the viewer with a gentle fabric wave so the complete national design stays legible. Surrounding additional flags may be dark Gehenna and light Trinity school banners with simple emblems rather than text. The Taegeukgi must be one of the strongest visual focal points. No Japanese flags.\n\nComposition: a single panoramic scene about 2.6:1, preferably 2048x784, intended for eventual 397x153 news display. Similar diagonal depth and massed flagpoles as the reference, but anime girl students instead of the photographed marchers. Keep prominent girls, halos and the complete Taegeukgi inside the frame. Refined anime linework, soft cel shading, carefully drawn expressive faces and fabric, hopeful spring daylight and harmonious rich colors, consistent Blue Archive environment art. All foreground and distant people female students, fully clothed, nonsexualized. Illustration only: no caption, no news UI, no readable text, no watermark, no borders, no montage."
+          }
+        },
+        {
+          "key": "newsk_event_009",
+          "args": {
+            "referenced_image_paths": [
+              "C:\\hoi\\test\\20261211-news-005-020-009-review\\newsk_event_009.png"
+            ],
+            "transparent_background": false,
+            "prompt": "Use case: style-transfer / compositing. Create ONE finished color anime news illustration for newsk_event_009, 'Fall of Seoul'. The supplied image is the exact architectural and scene reference: a frontal, centered view of the Gyeongbokgung palace hall with the Japanese flag hanging prominently on its facade. First faithfully colorize the palace scene, preserving the distinctive two-story tiled roof silhouette, Korean dancheong painted wood, white stone terrace and railing, symmetrical frontal perspective and the position of the hanging Japanese national flag. Then integrate Blue Archive students crying in the foreground. Render all elements in a coherent polished Blue Archive anime event-CG style, with a faithful fully colored palace background, not a monochrome photo or an unrelated fantasy castle.\n\nCRITICAL FLAG: keep the JAPANESE NATIONAL FLAG (Hinomaru), a WHITE rectangular field with ONE simple RED CIRCLE, hanging clearly in the same position on the palace. It must remain visibly readable between/above the foreground characters. NOT a rising-sun flag; not the Korean flag. The flag and palace must remain major recognizable scene elements, never concealed by a crowd.\n\nForeground: a small group of about SIX female Blue Archive students, primarily Gehenna and Trinity, visibly grieving the city's occupation. Two or three prominent students at lower left and lower right are crying, clear wet tear tracks down their cheeks, reddened watery eyes, trembling mouths; one wipes her eyes with a sleeve while a friend gently supports her shoulder. Others bow their heads or clutch their hands in distress. Gehenna students have dark black/charcoal uniforms with red details, small horns, some silver or dark hair and black school caps; Trinity students have white/cream and navy uniforms with blue ribbons, light or brown hair and angelic ornaments. Every student has her own recognizable floating halo. Show both schools clearly. Natural restrained grief and compassion, no comic faces or smiling through tears. The students should fit into the lower and side foreground, leaving the central palace facade and Japanese flag unobstructed. All depicted people, including any distant figures, must be female students. No soldiers or extra crowds needed.\n\nLighting and mood: fully colored but subdued overcast daylight, realistic Korean palace roof and timber colors, quiet mournful atmosphere. Respectful nonsexualized fully clothed school uniforms. Fine polished anime linework, emotive faces, delicate tears, soft cel shading, detailed coherent architecture. Very wide landscape about 2.6:1, preferably 2048x784, composition readable at eventual 397x153 news size. Entire scene is one coherent image, no panels. No violence, no injuries. No captions, no UI, no readable writing, no watermark, no decorative border. Output only this single finished illustration."
+          }
+        }
+      ],
+      "corrections": [
+        {
+          "asset": "newsk_event_020",
+          "prompt": "Use case: precise-object-edit. Edit ONLY the large central South Korean Taegeukgi in this supplied finished Blue Archive celebration illustration. Keep every student, face, pose, halo, uniform, flagpole, all other school flags, the parade crowd, flowers, Gwanghwamun background, lighting, colors, framing and image dimensions unchanged. Correct the four black trigrams of the main Taegeukgi to the exact real South Korean flag design. Treat the waving flag as one white rectangular plane, and place ONE group of THREE bars at EACH corner. Upper LEFT = ☰ GEON: all three bars unbroken (solid / solid / solid). Upper RIGHT = ☵ GAM: first bar broken in the center, second bar solid, third bar broken in the center (broken / solid / broken). Lower LEFT = ☲ RI: first bar solid, second bar broken in the center, third bar solid (solid / broken / solid). Lower RIGHT = ☷ GON: all three bars broken in the center (broken / broken / broken), so exactly six separated short black segments. Do not swap the upper-right and lower-left trigrams. Use three parallel bars per corner, not two bars, four blocks, checkerboards, or a random array. Preserve the central red-over-blue taegeuk circle and the white cloth. Align the actual official Taegeukgi diagram with the existing fabric perspective and gentle folds; every trigram should remain recognizable. This is a small localized accuracy correction to the FLAG ONLY, not a redraw of the characters or scene. Output only the corrected finished illustration.",
+          "reference_images": [
+            "C:\\Users\\jaewo\\.codex\\generated_images\\01a26442-a491-70a3-927b-ed3154b99271\\exec-f825e450-fe9e-446a-9ea4-ca6fbd4697cd.png"
+          ],
+          "output": "newsk_event_020-correction1.png",
+          "selected": false
+        },
+        {
+          "asset": "newsk_event_020",
+          "prompt": "Edit target = image 1, the completed Blue Archive Seoul liberation parade. Image 2 = an EXACT graphic design reference of the real South Korean Taegeukgi. Replace ONLY the printed design of the big white Korean flag in image 1 with the exact national flag artwork from image 2. Transfer the red/blue taegeuk AND all FOUR black trigram groups faithfully from image 2 onto the existing gently waving flagcloth, preserving their exact count of bars, breaks, and corner locations. Do not invent the trigrams from memory: use the second image literally. In particular the upper-left corner must have exactly THREE unbroken bars, not four; the lower-right must have exactly THREE divided bars with SIX black segments. Keep the second image's upper-right and lower-left patterns exactly as shown. Apply subtle perspective to fit the existing cloth, without obscuring or multiplying any bars. Keep all students and their faces, poses, hands, clothing, halos, hair, expressions, other flags, Seoul palace background, parade, lighting, canvas size, composition and art style unchanged. A precise flag-design correction only. Deliver only the single edited illustration, without any diagram or explanatory text.",
+          "reference_images": [
+            "C:\\Users\\jaewo\\.codex\\generated_images\\01a26442-a491-70a3-927b-ed3154b99271\\exec-43ec4d53-8f2f-49a8-b779-95b9a2a84826.png",
+            "C:\\hoi\\test\\20261211-news-005-020-009-art\\taegeukgi-reference.png"
+          ],
+          "output": "newsk_event_020.png",
+          "selected": true
+        }
+      ],
+      "final_images": [
+        {
+          "asset": "newsk_event_005",
+          "file": "newsk_event_005.png",
+          "generation_original": "C:\\Users\\jaewo\\.codex\\generated_images\\01a26442-a491-70a3-927b-ed3154b99271\\exec-d0b075f4-721d-43a5-a37a-263967f06e36.png",
+          "sha256": "8345613dcc6fd47f1bdff0bf06fb1666eb6ef7992c3229b2e3b6832bfd6229a6",
+          "dimensions": [
+            2032,
+            774
+          ]
+        },
+        {
+          "asset": "newsk_event_020",
+          "file": "newsk_event_020.png",
+          "generation_original": "C:\\Users\\jaewo\\.codex\\generated_images\\01a26442-a491-70a3-927b-ed3154b99271\\exec-3ce0e254-2ab2-405c-a9a7-db1bc784c3f6.png",
+          "sha256": "c970af9a073aac451bad3bba207b979db20473f7ba9b9271cb24c6eff398c02a",
+          "dimensions": [
+            2030,
+            775
+          ]
+        },
+        {
+          "asset": "newsk_event_009",
+          "file": "newsk_event_009.png",
+          "generation_original": "C:\\Users\\jaewo\\.codex\\generated_images\\01a26442-a491-70a3-927b-ed3154b99271\\exec-7de0a009-c3f9-48bc-aec8-e17b3802f4ff.png",
+          "sha256": "b30276b874d08f5c207fb9f1de75935c2d2186571b89e90b890d777f3f917ae4",
+          "dimensions": [
+            2019,
+            779
+          ]
+        }
+      ],
+      "references": [
+        {
+          "file": "taegeukgi-reference.png",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Flag_of_South_Korea.svg/960px-Flag_of_South_Korea.svg.png",
+          "author": "Original: Government of the Republic of Korea; vector: Great Brightstar and others",
+          "role": "Exact flag diagram input for second localized correction of 020"
+        },
+        {
+          "files": [
+            "C:\\hoi\\test\\20261211-news-005-020-009-review\\newsk_event_020.png",
+            "C:\\hoi\\test\\20261211-news-005-020-009-review\\newsk_event_009.png"
+          ],
+          "role": "Decoded existing DDS references: parade composition and palace architecture/flag location",
+          "source_rights": "Individual prior-image provenance and redistribution permission unconfirmed; preserve this limitation"
+        }
+      ],
+      "rights": "Blue Archive character-design rights remain with their respective owners. User requested these derivative fan illustrations; no official distribution licence asserted.",
+      "validation": "Visual inspection: 005 has Haruna centered with Hina, Ako, Iori, Chinatsu; 020 shows both schools and a prominent corrected Taegeukgi; 009 retains colored Gyeongbokgung/Hinomaru with crying female students from both schools. Preview-only; no game rendering test or runtime integration.",
+      "external_folder": "C:\\hoi\\test\\20261211-news-005-020-009-art",
+      "reference_file_sha256": {
+        "C:\\hoi\\test\\20261211-news-005-020-009-art\\taegeukgi-reference.png": "641445d4b4c90e7c4dc34a81b66f1d9613fb86bf1064166b372f27b79089b98d",
+        "C:\\hoi\\test\\20261211-news-005-020-009-review\\newsk_event_020.png": "eec41f7abb6715f05b911308bc091f94966b5c8eaa7f80062c40596fa892a6e9",
+        "C:\\hoi\\test\\20261211-news-005-020-009-review\\newsk_event_009.png": "c28f74b187e053488323da00c2d5bbaa8efdccc86b8ac2572ce3b6719617f253"
+      }
+    },
+    "latest_character_corrections": {
+      "date": "2026-12-11",
+      "tool": "Built-in image_gen",
+      "model": "Not exposed by tool",
+      "scope": "User requested artwork corrections only; no DDS/runtime integration performed for these two edits.",
+      "originals": [
+        {
+          "file": "input-005.png",
+          "role": "User-attached five-person Gehenna ceremony edit target"
+        },
+        {
+          "file": "input-020.png",
+          "role": "User-attached Seoul liberation parade edit target"
+        }
+      ],
+      "references": [
+        {
+          "file": "references/haruna-official.jpg",
+          "source": "https://x.com/Blue_ArchiveJP/status/1334694035479400448",
+          "image_url": "https://pbs.twimg.com/media/EoXJJpkU8AcPinn.jpg?name=orig",
+          "role": "Haruna standard outfit reference"
+        },
+        {
+          "file": "references/ako-full-official.png",
+          "source": "https://sh-anime.shochiku.co.jp/bluearchive-anime/character/amau-ako/",
+          "image_url": "https://sh-anime.shochiku.co.jp/bluearchive-anime/assets/images/common/character/ako/chara-ako-front.png",
+          "role": "Ako official front outfit model sheet"
+        },
+        {
+          "file": "references/iori-full-official.png",
+          "source": "https://sh-anime.shochiku.co.jp/bluearchive-anime/character/shiromi-iori/",
+          "image_url": "https://sh-anime.shochiku.co.jp/bluearchive-anime/assets/images/common/character/iori/chara-iori-front.png",
+          "role": "Iori official front outfit model sheet"
+        },
+        {
+          "file": "references/chinatsu-full-official.png",
+          "source": "https://sh-anime.shochiku.co.jp/bluearchive-anime/character/hinomiya-chinatsu/",
+          "image_url": "https://sh-anime.shochiku.co.jp/bluearchive-anime/assets/images/common/character/chinatsu/chara-chinatsu-front.png",
+          "role": "Chinatsu official front outfit model sheet"
+        },
+        {
+          "file": "references/nagisa-official.jpg",
+          "source": "https://x.com/Blue_ArchiveJP/status/1627503590750433283",
+          "image_url": "https://pbs.twimg.com/media/FpYN407aEAE9hJP.jpg?name=orig",
+          "role": "Nagisa identity and standard clothing"
+        },
+        {
+          "file": "references/mine-official.jpg",
+          "source": "https://x.com/Blue_ArchiveJP/status/1611558385937440768",
+          "image_url": "https://pbs.twimg.com/media/Fl1nzx_aYAEm4lc.jpg?name=orig",
+          "role": "Mine identity and standard clothing"
+        }
+      ],
+      "edits": [
+        {
+          "asset": "newsk_event_005",
+          "stage": "four-standard-outfits",
+          "prompt": "Use case: identity-preserve / precise-object-edit. Correct the clothing in IMAGE 1, the wide five-character Gehenna proclamation scene. Image 1 is the EDIT TARGET. Images 2, 3, 4 and 5 are OFFICIAL STANDARD-OUTFIT references for Haruna, Ako, Iori and Chinatsu respectively. Follow those actual garments and accessories closely rather than redesigning them into matching military officer uniforms. Keep the polished detailed anime rendering and lighting of image 1, not the flat sheet style of the references.\n\nCHARACTER POSITIONS MUST STAY: from viewer left to right, Hina, Ako, HARUNA in the center behind the lectern, Iori, Chinatsu. HINA (the far-left pale-haired girl with large dark horns) is NOT an edit target: preserve her exactly. Keep all five people's placement, faces, expressions, body scale and main poses, the central lectern, academy architecture, flags, sunlight and panoramic dimensions. No extra people and no one missing.\n\nCENTER HARUNA — use image 2 literally for the clothing. Remove the invented large fur shoulder trim, gold aiguillettes/tassels, ornate epaulettes and white frilly cravat. Her true outfit is a clean white long-sleeved blouse with a BLACK long necktie, black high-waisted double-breasted fitted skirt/waist panel with gold buttons, and a black coat DRAPED OVER HER SHOULDERS, with pale blue inner lining, thin gold edging and red sleeve cuffs. Her standard black military-style cap has its official badge and white band/stripe details; remove the invented red flower decoration. Keep her long silver hair and red eyes and central commanding but graceful expression. The hand on the lectern should be bare as in her standard outfit, naturally posed. Do not import the rifle or promotional-card background from the reference.\n\nAKO — second from left, blue hair, use image 3 for clothing and accessories. Replace the generic gold-trimmed officer jacket and chains with her actual white blouse front, fitted dark NAVY sleeves and high-waisted navy front panels, LIGHT BLUE waist/cuff striping, red Prefect armband, black gloves and the signature BLACK CHOKER WITH A LARGE GOLD BELL. Use her correct black hairband and one-sided RED hair ornament with dark bow; remove the invented pair of huge black curved horns on this girl. Keep her original folder-holding pose. Match the actual reference silhouette, not a new blazer.\n\nIORI — second from right, long silver twin tails, use image 4 for clothing. Her upper body must have a WHITE long-sleeved collared BLOUSE, BLACK necktie with the white chevron detail, a small gold chest pin, black fitted high-waisted waist panel and black pleated skirt. Red Prefect armband and black gloves with red seam details. REMOVE her black officer jacket. Retain her crossed-arms pose, silver twin tails, pointed ears and naturally tan skin; maintain the recognizable official character identity.\n\nCHINATSU — far right, pink hair and glasses, use image 5 for clothing and accessories. Replace her black officer jacket with her WHITE long-sleeved FRILLED-FRONT BLOUSE and thin RED RIBBON TIE, black high-waisted pleated skirt, red Prefect armband and RED gloves, red tights if visible. Correct her head accessory to the official BLACK HAIR BOW, not a military hat, and use her recognizable dark glasses. Keep her folder-holding pose, pink hair and calm friendly expression.\n\nAll reference images are identity/clothing guides only: do not add their page graphics, lettering, backgrounds or weapons. Match the garments themselves accurately while fitting the existing poses and lighting. Do not alter Hina, the scene layout, architecture or lectern. Fully clothed, neutral official school-event presentation; no emphasis on bodies. No new captions, no UI, no watermark. Output one finished edited panoramic illustration, approximately the original 2032x774 format.",
+          "output": "newsk_event_005-costume-pass.png",
+          "generation_original": "C:\\Users\\jaewo\\.codex\\generated_images\\01a26442-a491-70a3-927b-ed3154b99271\\exec-71b02ac8-c994-45b2-974b-d4f7b69b69b1.png",
+          "dimensions": [
+            2033,
+            774
+          ],
+          "sha256": "9a1097d46d0aa79e6c9fcea4d6004f1dfb07923bef433b582a4cab0aefe517db"
+        },
+        {
+          "asset": "newsk_event_005",
+          "stage": "Haruna-tie-detail",
+          "prompt": "Make one tiny localized costume correction to IMAGE 1 only. Image 2 is the official Haruna outfit reference. The central silver-haired HARUNA behind the lectern currently has two large WHITE V/CHEVRON STRIPES on her black necktie, accidentally copied from Iori's tie. REMOVE those white chevrons from HARUNA'S tie. Haruna's tie must be a clean BLACK necktie with only the small official star-shaped pins/ornaments near its upper part as shown in image 2. Do not copy Iori's chevron pattern onto Haruna. IORI, second from right, should KEEP her own black tie with white chevrons unchanged. Change ONLY these small markings on the central Haruna necktie; do not change the tie shape, blouse, coat, cape, hands, hat, hair, face, pose, body scale, lighting or any other detail. All five characters and all their corrected outfits, especially Ako's bell collar and white/navy uniform, Iori's white blouse and Chinatsu's white frilled blouse and red gloves, must stay exactly like image 1. Preserve Hina completely. Preserve the background, lectern, composition, proportions and full panoramic dimensions. Output just the finished edited illustration, no text.",
+          "output": "newsk_event_005-corrected.png",
+          "generation_original": "C:\\Users\\jaewo\\.codex\\generated_images\\01a26442-a491-70a3-927b-ed3154b99271\\exec-0e40300f-d150-44a1-83e1-9d6adaccef29.png",
+          "selected": true,
+          "dimensions": [
+            2033,
+            773
+          ],
+          "sha256": "88bff1feb2937006e4e1a9c1d12e4e5871006031dbc93f7b12f51ffa7ed765bc"
+        },
+        {
+          "asset": "newsk_event_020",
+          "stage": "Nagisa-and-Mine-identity",
+          "prompt": "Use case: identity-preserve / precise-object-edit. IMAGE 1 is the edit target: the finished wide Blue Archive Seoul liberation flag parade. IMAGE 2 is an OFFICIAL character design reference for KIRIFUJI NAGISA (桐藤ナギサ). IMAGE 3 is an OFFICIAL character design reference for AOMORI MINE (蒼森ミネ). Correct EXACTLY TWO foreground girls in image 1 so they are unmistakably those official characters, faithfully following images 2 and 3. Do not use generic Trinity girls.\n\nEDIT A — NAGISA: the prominent light-haired girl just left of center, directly beneath the large South Korean flag and holding its pole with both hands, becomes Kirifuji Nagisa exactly as in image 2. Match her ash-beige long straight hair, face and amber eyes, white-and-pink lily hair ornament with green leaves, recognizable pale pink elliptical halo with small spikes, white feather wings, and precise standard outfit. Important outfit details from reference: large BLACK chest ribbon, white short capelet with fine gold trim over a white long-sleeved double-breasted long uniform dress, gray collar and gray harness-like straps, navy inner skirt, opaque black tights and white shoes where visible. Remove the invented blue chest bow and generic ornate Trinity outfit on this girl. Keep her exact position, flag-gripping pose, stature and cheerful but elegant parade expression. Her white wings are allowed to be visible behind her.\n\nEDIT B — MINE: the prominent blue-haired girl just RIGHT of the big Taegeukgi, who currently carries the white-and-gold Trinity school banner, becomes Aomori Mine exactly as in image 3. Match her distinctive pale blue long braided hairstyle with pink accent, bright GREEN eyes, small blue flower-shaped hair clips, WHITE NURSE CAP with a pink cross and dark ribbon behind it, blue feather wings, and exact standard Remedial Knights outfit: a fitted long WHITE medical coat with black shoulder edging and pink trim, gold buttons, black high-neck inner bodice, a PINK bow at the neck and PINK belt, pink medical bag if visible, white gloves, black stockings and white shoes if visible. She holds the EXISTING SCHOOL FLAGPOLE naturally in her same place with a warm confident smile. Use image 3 for character identity and clothing only; do not import the firearm, shield, profile-card background, captions or logos into the parade.\n\nINVARIANTS: change only these two characters as needed for accurate identities and standard outfits. Keep all other girls and crowds, faces, clothes and poses unchanged. Preserve the existing Taegeukgi exactly, including red/blue center and all four black trigram groups; preserve every other flag, flagpole and fabric arrangement. Keep the Seoul/Gwanghwamun background, flowering trees, sunlight, celebration, composition, image dimensions and polished anime rendering. No additional people, no scene redesign, no new captions or UI. The two official profile cards are reference-only and must never appear as cards in the finished scene. Output ONE finished edited illustration at the original panoramic ratio.",
+          "output": "newsk_event_020-nagisa-mine.png",
+          "generation_original": "C:\\Users\\jaewo\\.codex\\generated_images\\01a26442-a491-70a3-927b-ed3154b99271\\exec-9d7b9788-4011-4b18-b42e-d7d96e3c236c.png",
+          "selected": true,
+          "dimensions": [
+            2030,
+            775
+          ],
+          "sha256": "3b0cb5e97924bbaf1c948fc0cd753e511c0f7040f2ba39f5800f420ac36f82ab"
+        }
+      ],
+      "visual_validation": "005: Haruna black tie/star details and draped standard coat; Ako bell collar and white/navy clothing; Iori white blouse and own chevron tie; Chinatsu frilled blouse, red ribbon and red gloves. Hina and composition retained. 020: Taegeukgi carried by Nagisa with ash-beige hair/lilies/black ribbon/white uniform; Mine with nurse cap, blue braids, pink ribbon/belt and medical coat carries the school banner. Existing parade scene and flag design retained.",
+      "authorship": "AI-edited derivative Blue Archive fan illustrations. Official art is used as character/clothing reference, not as a copied promotional-card layout. Underlying character and official illustration rights remain with their respective owners; no separate official redistribution licence is asserted.",
+      "file_hashes": {
+        "input-005.png": "f23ebb2fb0d189339b53da1c716adedd38ab9549ec4839abdb1d6de55c4ec83a",
+        "input-020.png": "fc205a4940b79911b0fb5202557f6dd117bc9afe5c900777f5ea195ebbc473f9",
+        "newsk_event_005-corrected.png": "88bff1feb2937006e4e1a9c1d12e4e5871006031dbc93f7b12f51ffa7ed765bc",
+        "newsk_event_005-costume-pass.png": "9a1097d46d0aa79e6c9fcea4d6004f1dfb07923bef433b582a4cab0aefe517db",
+        "newsk_event_020-nagisa-mine.png": "3b0cb5e97924bbaf1c948fc0cd753e511c0f7040f2ba39f5800f420ac36f82ab",
+        "references\\ako-full-official.png": "c5dbb21c3942d25effd4d0d8f67b60549aa4b255df4158cb963e644b88eb53bc",
+        "references\\ako-official.png": "5f70227769a7d4ff606483fbd81fc7bc3074b079f63c4e1d0db2c4844bb33be8",
+        "references\\chinatsu-full-official.png": "4bc57571f419c7525178bdb2919284680bd0a1ed8ebd7f04ea9e937b1c2262f2",
+        "references\\chinatsu-official.png": "979d3d4831782120d9dd2f53a89f39353ed4c6ba10359f5dbd6be675f00287ce",
+        "references\\haruna-official.jpg": "eb30daf97a348bee8785057a30f0913613110c381e8b18ab1e7de9d7c22ae364",
+        "references\\iori-full-official.png": "e9be6bd6bebb6a8ef0ec99a7a2c57cdd45975f6ce2708703a82c0a14b1e43189",
+        "references\\iori-official.png": "2585a396e18faf535a5c3d2df8aab9f57c6ed80a9a75d8ad8ee7f0be5658ba20",
+        "references\\mine-official.jpg": "1b94b4b2ae8330eae4ff379f70586be22ae19dfbf6603db2501c41259cd1f8f0",
+        "references\\nagisa-official.jpg": "46f62ded01f9c31d7865a1606fd8be4d9d90b369e98d0ad7d3dc7862277d81c6"
+      }
+    },
+    "record_files": [
+      "C:\\hoi\\test\\20261211-news-005-020-009-art\\final-generation-record.json",
+      "C:\\hoi\\test\\20261211-news-character-corrections\\generation-record.json"
+    ],
+    "record_files_sha256": {
+      "C:\\hoi\\test\\20261211-news-005-020-009-art\\final-generation-record.json": "73af1c768516d0a84f27498ae5bd74d48e3476d9281d21decd479ad86308a54d",
+      "C:\\hoi\\test\\20261211-news-character-corrections\\generation-record.json": "6e1da57d5b812694829c557a5679c37faa703b8e4b30a3e201899dbe27a547b1"
+    },
+    "historical_preview_status": "The embedded generation records describe preview-only states before this integration. Current runtime state is recorded by this top-level document."
+  },
+  "converter": {
+    "library": "Pillow",
+    "version": "13.0.0",
+    "library_location": "C:\\hoi\\test\\korean-democratic-arsenal-asian-photos-20261205\\vendor"
+  },
+  "processing": "Whole-canvas Lanczos resize of each latest selected PNG to 397x153 without crop, compositing or repainting. Reuse the corresponding parent legacy DDS 128-byte BGRA32 header and write the resized approved RGBA image as BGRA pixels. Preserve fully opaque alpha, one 2D frame and one mip level without lower mipmaps. No parent RGB is copied.",
+  "assets": [
+    {
+      "event_id": "newsk.8",
+      "news_title": "국가재건최고회의의 대한민국 제 2공화국 선포",
+      "scene": "하루나 중앙, 히나·아코·이오리·치나츠 동석; 공식 자료를 참고한 네 인물의 기본 복장 교정본.",
+      "sprite": "GFX_newsk_event_005",
+      "parent_event_file": "events/NewsEvents_KOR__008_newsk_8.txt",
+      "parent_sprite_definition": "interface/eventpictures_HoK__02_korean_news.gfx",
+      "runtime_path": "gfx/event_pictures/newsk_event_005.dds",
+      "dimensions": [
+        397,
+        153
+      ],
+      "format": "Legacy uncompressed BGRA32, one 2D frame, one mip level, no lower mipmaps",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "runtime_bytes": 243092,
+      "runtime_sha256": "11994a27f58fbb4498fdc6aa442c5a2edc3a5bc606263c22ade71e52ff2393ed",
+      "source_png": "C:\\hoi\\test\\20261211-news-character-corrections\\newsk_event_005-corrected.png",
+      "source_dimensions": [
+        2033,
+        773
+      ],
+      "source_sha256": "88bff1feb2937006e4e1a9c1d12e4e5871006031dbc93f7b12f51ffa7ed765bc",
+      "native_preview": "C:\\hoi\\test\\20261211-three-news-apply\\previews\\newsk_event_005-native.png",
+      "previous_submod_sha256": "70bbbd86cf8d7999fa66ebfd9afb70066fdfc8a6e3c9106efd81f4d3c5c41e7d",
+      "previous_submod_bytes": 31328,
+      "previous_submod_format": "DXT1/BC1",
+      "sharing": "No other existing runtime event caller found."
+    },
+    {
+      "event_id": "newsk.28",
+      "news_title": "서울 해방",
+      "scene": "태극기를 든 나기사와 학교 깃발을 든 미네, 게헨나·트리니티 학생들의 서울 해방 행진.",
+      "sprite": "GFX_newsk_event_020",
+      "parent_event_file": "events/NewsEvents_KOR__028_newsk_28.txt",
+      "parent_sprite_definition": "interface/eventpictures_HoK__02_korean_news.gfx",
+      "runtime_path": "gfx/event_pictures/newsk_event_020.dds",
+      "dimensions": [
+        397,
+        153
+      ],
+      "format": "Legacy uncompressed BGRA32, one 2D frame, one mip level, no lower mipmaps",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "runtime_bytes": 243092,
+      "runtime_sha256": "8bdd97e85c11627bf41d93d9db03fac466d17153a450413201cba08b21a485f1",
+      "source_png": "C:\\hoi\\test\\20261211-news-character-corrections\\newsk_event_020-nagisa-mine.png",
+      "source_dimensions": [
+        2030,
+        775
+      ],
+      "source_sha256": "3b0cb5e97924bbaf1c948fc0cd753e511c0f7040f2ba39f5800f420ac36f82ab",
+      "native_preview": "C:\\hoi\\test\\20261211-three-news-apply\\previews\\newsk_event_020-native.png",
+      "previous_submod_sha256": "4a87d500a4155c1e6e35e202fcc665ff56e9548cc0176bd4dc8cfd2f3c7eabad",
+      "previous_submod_bytes": 243092,
+      "previous_submod_format": "Uncompressed BGRA32",
+      "sharing": "No other existing runtime event caller found."
+    },
+    {
+      "event_id": "newsk.11",
+      "news_title": "서울 함락",
+      "scene": "일장기가 걸린 경복궁과 점령을 슬퍼하며 우는 게헨나·트리니티 학생들.",
+      "sprite": "GFX_newsk_event_009",
+      "parent_event_file": "events/NewsEvents_KOR__011_newsk_11.txt",
+      "parent_sprite_definition": "interface/eventpictures_HoK__02_korean_news.gfx",
+      "runtime_path": "gfx/event_pictures/newsk_event_009.dds",
+      "dimensions": [
+        397,
+        153
+      ],
+      "format": "Legacy uncompressed BGRA32, one 2D frame, one mip level, no lower mipmaps",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "runtime_bytes": 243092,
+      "runtime_sha256": "d6b748d08ea483e98896c503db0bb031b27476961758b9bf93d553fbf827b0a6",
+      "source_png": "C:\\hoi\\test\\20261211-news-005-020-009-art\\newsk_event_009.png",
+      "source_dimensions": [
+        2019,
+        779
+      ],
+      "source_sha256": "b30276b874d08f5c207fb9f1de75935c2d2186571b89e90b890d777f3f917ae4",
+      "native_preview": "C:\\hoi\\test\\20261211-three-news-apply\\previews\\newsk_event_009-native.png",
+      "previous_submod_sha256": "a47e5d69881e7ebde1767bd59deeb431a3e8ba5bfe636248d7419b24492efb82",
+      "previous_submod_bytes": 243092,
+      "previous_submod_format": "Uncompressed BGRA32",
+      "sharing": "No other existing runtime event caller found."
+    }
+  ],
+  "validation": {
+    "static": "All source hashes match selected generation records and original image_gen outputs; each DDS header matches its current parent exactly; decoded RGBA pixels match the resized source exactly.",
+    "native_size_preview": {
+      "005": "Inspected at 397x153: all five characters and corrected outfits, central Haruna and lectern remain visible; no additional crop from the approved original.",
+      "020": "Inspected at 397x153: Nagisa, nurse-capped Mine and the large central Taegeukgi remain distinct, with both school groups and celebration visible.",
+      "009": "Inspected at 397x153: centered colored Gyeongbokgung, white flag with red disc and grieving students remain visible."
+    },
+    "mapping": "Each texture is referenced by its corresponding existing GFX sprite and exactly one parent news event; no additional shared runtime callers were found.",
+    "runtime_ui": "Not run. Static paths and decoded previews do not verify the active launcher copy or actual game rendering.",
+    "independent_review": "A second read-only review of all three 397x153 previews confirmed the five-person 005 cast and corrected clothing, Nagisa/Taegeukgi and nurse-capped Mine in 020, and the palace/Hinomaru with grieving students in 009. No additional crop or blocking visual issue found. Fine individual tear lines in 009 are reduced at native size while the grieving expressions and gestures remain readable."
+  },
+  "external_evidence": "C:\\hoi\\test\\20261211-three-news-apply",
+  "cleanup": {
+    "test_artifacts_in_repository": false,
+    "runtime_processes_started": false,
+    "user_settings_changed": false,
+    "temporary_instrumentation": "None",
+    "preserved_outside_repository": "Selected PNG originals and generation records, previous DDS/README/descriptor backups, parent mapping evidence, conversion recipe, staged DDS files and native-size previews."
+  },
+  "integration": {
+    "status": "Applied as three same-path DDS overrides in the anime submod.",
+    "date": "2026-12-11",
+    "readme_before_sha256": "717ee52a0b1a21db059a6ad3e3a247bb0526a178f83c1286686dae865fb77f17",
+    "readme_after_sha256": "8dd03a0e345e30b5b6a8130006964825436cb1501fbf5e81f15b9c66bac92675",
+    "readme_line_ending": "LF",
+    "readme_bom_preserved": true,
+    "event_logic_changed": false,
+    "sprite_definitions_changed": false,
+    "descriptor_changed": false,
+    "parent_files_changed": false,
+    "previous_asian_union_integration_preserved": true,
+    "git_commit_push_or_workshop_upload": "Not performed."
+  }
+}
